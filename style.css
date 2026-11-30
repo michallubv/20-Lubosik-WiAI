@@ -1,0 +1,22 @@
+   body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+        h2 {
+            color: navy;
+        }
+        img {
+            width: 450px;
+            max-width: 100%;
+        }
+        figure {
+            margin-left: 0;
+        }
+        figcaption {
+            font-style: italic;
+        }
